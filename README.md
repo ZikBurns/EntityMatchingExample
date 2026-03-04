@@ -39,4 +39,4 @@ pip install requirements.txt
 ```
 
 # Usage
-To run the code, an IDE such as PyCharm or Jupyter Notebook can be used. The main code is in `beer_qwen_batch.ipynb`.
+To run the code, an IDE such as PyCharm or Jupyter Notebook can be used. The main code is in `beer_qwen_batch.ipynb`, which uses BeerAdvo-RateBeer to perform Entity Matching.
